@@ -12,7 +12,9 @@
   ✦ 𝑺𝒆𝒆𝒌𝒊𝒏𝒈 𝒎𝒚 𝒐𝒘𝒏 𝒊𝒅𝒆𝒂𝒍𝒔 ✦
 </p>
 
-<img src="tenor.com/id/view/limbus-company-gif-17719505235537059258" width="250">
+<div align="center">
+  <img src="limbus-company.gif" width="300">
+</div>
 
 <p>
   𝑯𝒆𝒍𝒍𝒐!! 𝑾𝒆𝒍𝒄𝒐𝒎𝒆 𝒕𝒐 𝒎𝒚 𝒑𝒓𝒐𝒇𝒊𝒍𝒆!
