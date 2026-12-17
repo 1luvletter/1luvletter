@@ -1,10 +1,10 @@
+<div align="center">
+  
 </p>
 <h3>────୨ৎ────</h3>
 </p>
 
 <br>
-
-<div align="center">
 
 <!-- DON QUIXOTE BANNER -->
 <img width="100%" src="Untitled3_20261219003917.png">
@@ -38,9 +38,9 @@
 
 ### ⚜️ ABOUT ME ⚜️
 
-✦ Hello, I'm [Yanio]!
+✦ Yanio! | infp | she / her.
 
-✦ I enjoy coding and exploring new things.
+✦ c+h freely | w2i always.
 
 ✦ Always chasing my own ideals!
 
