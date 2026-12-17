@@ -57,8 +57,8 @@ A wandering knight, chasing ideals beyond the stars.
 
 ━━━━━━━━━━━━━━━━━━━━
 
-
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=USERNAME_KAMU&label=Profile%20Visitors&color=FFD700&style=for-the-badge" />
-</div>
-
+  
+</p>
+<h3>────୨ৎ────</h3>
+</p>
