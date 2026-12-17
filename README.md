@@ -28,9 +28,18 @@
 <br>
 
 
-「 𝑨 𝑲𝑵𝑰𝑮𝑯𝑻'𝑺 𝑫𝑹𝑬𝑨𝑴 」
+### 「 To dream is to pursue. 」
 
-✧ 𝑭𝒐𝒓 𝒋𝒖𝒔𝒕𝒊𝒄𝒆, 𝒉𝒐𝒏𝒐𝒖𝒓 & 𝒈𝒍𝒐𝒓𝒚! ✧
+A wandering knight, chasing ideals beyond the stars.
+
+<br>
+
+✦ Justice · Glory · Dreams · Fixers ✦
+
+<br>
+
+*May my journey be ever glorious!*
+
 
 <br>
 
@@ -40,10 +49,16 @@
 
 ✦ Yanio! | infp | she / her.
 
-✦ c+h freely | w2i always.
+✦ c+h freely | offtab | w2i always.
 
-✦ Always chasing my own ideals!
+✦ artist | writer.
+
+'    do not copy or take inspo from my skins!    '
 
 ━━━━━━━━━━━━━━━━━━━━
 
-### 🌙 THANK YOU FOR VISITING!
+
+<div align="center">
+<img src="https://komarev.com/ghpvc/?username=USERNAME_KAMU&label=Profile%20Visitors&color=FFD700&style=for-the-badge" />
+</div>
+
